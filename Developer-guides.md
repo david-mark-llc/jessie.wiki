@@ -1,3 +1,5 @@
+Thinking of contributing to Jessie? This is the place for you.
+
 To begin working on Jessie there are a few simple things you have to be aware of.
 
 ### Functions
