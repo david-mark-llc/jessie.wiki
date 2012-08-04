@@ -1,4 +1,4 @@
-## Welcome to the Jessie wiki!
+## Welcome to the Jessie Wiki!
 
 * [Developer Guides](https://github.com/rassie/jessie/wiki/Developer-guides)
 * [User Guides](https://github.com/rassie/jessie/wiki/User-guides)
