@@ -6,18 +6,6 @@ To begin working on Jessie there are a few simple things you have to be aware of
 
 You will most likely be contributing to a function. All functions can be found in their own folder under "functions" in the repo. Each function has a number of renditions. Which leads to renditions...
 
-### Renditions
-
-A rendition is an implementation of a function based on feature detection and/or testing. See the [user guides](https://github.com/rassie/jessie/wiki/User-guides) for more on this.
-
-### Type checking
-
-When type-checking put the type on the left hand side. It doesn't read as well but we have a good reason. The reason is that typos that exclude the second "=" will fail immediately, rather than creating an assignment.
-
-	"string" == typeof whatever // good
-
-	typeof whatever == "string" // bad
-
 ### File naming
 
 For now each rendition should be held in a file called rendition#.js. So for example inside the attachListener folder we have three renditions:
@@ -70,6 +58,14 @@ This names the function and will ultimately be called using `jessie.theNameOfThe
 	}
 
 This part varies - sometimes it's one line for detection and sometimes it's more involved. The principle is you detect a particular feature and assign that implementation to the function name variable when the feature detection has passed.
+
+### Type checking
+
+When type-checking put the type on the left hand side. It doesn't read as well but we have a good reason. The reason is that typos that exclude the second "=" will fail immediately, rather than creating an assignment.
+
+	"string" == typeof whatever // good
+
+	typeof whatever == "string" // bad
 
 ### Find code and tips to help contribute
 
