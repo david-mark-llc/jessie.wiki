@@ -1,31 +1,25 @@
 Thinking of contributing to Jessie? This is the place for you.
 
-To begin working on Jessie there are a few simple things you have to be aware of.
-
 ### Functions
 
-You will most likely be contributing to a function. All functions can be found in their own folder under "functions" in the repo. Each function has a number of renditions. Which leads to renditions...
+You will find all the functions under the _functions_ directory. Either edit an existing rendition or add a new one. Follow the _Rendition structure_ found below.
 
-### Renditions
-
-A rendition is written based on feature detection and/or testing. Different browsers require different APIs to achieve the same functionality. A rendition provides support for 1 or more browsers. Check out the existing code to find out more.
-
-Each rendition should be held in a file called rendition#.js. So for example inside the attachListener folder we have three renditions:
-
-* rendition1.js
-* rendition2.js
-* rendition3.js
-
-Note: The number is not a version - it is an ID to represent a particular rendition. Each rendition is suitable depending on context.
+If you want to create a new function for Jessie then create a new folder with the name of the function as the name and follow the _Rendition structure_ below.
 
 ### Rendition structure
 
 There are coding conventions used for each rendition and it should look something like this:
 
 	/*global html,isHostMethod*/
+
 	/*
 	Description:
 	The description of the rendition
+	*/
+
+        /*
+	Degrades:
+	Where this rendition will degrade
 	*/
 
 	var theNameOfTheFunction;
@@ -48,6 +42,13 @@ This tells the builder and jslint what the dependencies are for the rendition.
 	*/
 
 This is exposed in the builder web UI giving a description of what features this rendition relies on and to what context it is best suited.
+
+        /*
+	Degrades:
+	Where this rendition will degrade
+	*/
+
+This is also exposed in the builder web UI giving information of where this rendition is going to degrade.
 
 	var theNameOfTheFunction;
 
