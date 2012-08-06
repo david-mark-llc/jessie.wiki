@@ -6,15 +6,17 @@ To begin working on Jessie there are a few simple things you have to be aware of
 
 You will most likely be contributing to a function. All functions can be found in their own folder under "functions" in the repo. Each function has a number of renditions. Which leads to renditions...
 
-### File naming
+### Renditions
 
-For now each rendition should be held in a file called rendition#.js. So for example inside the attachListener folder we have three renditions:
+A rendition is written based on feature detection and/or testing. Different browsers require different APIs to achieve the same functionality. A rendition provides support for 1 or more browsers. Check out the existing code to find out more.
+
+Each rendition should be held in a file called rendition#.js. So for example inside the attachListener folder we have three renditions:
 
 * rendition1.js
 * rendition2.js
 * rendition3.js
 
-Note: The number is not a version - it is an ID to represent a particular rendition. Each rendition is suitable depending on context. More on this above under "User guides > Renditions".
+Note: The number is not a version - it is an ID to represent a particular rendition. Each rendition is suitable depending on context.
 
 ### Rendition structure
 
