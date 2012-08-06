@@ -4,7 +4,11 @@ To begin working on Jessie there are a few simple things you have to be aware of
 
 ### Functions
 
-You will most likely be contributing to a function. All functions can be found in their own folder under "functions" in the repo. Each function has a number of renditions.
+You will most likely be contributing to a function. All functions can be found in their own folder under "functions" in the repo. Each function has a number of renditions. Which leads to renditions...
+
+### Renditions
+
+A rendition is an implementation of a function based on feature detection and/or testing. See the [user guides](https://github.com/rassie/jessie/wiki/User-guides) for more on this.
 
 ### Type checking
 
