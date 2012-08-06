@@ -28,7 +28,7 @@ So again, why not? Try something different. It's the universal solution for thin
 
 ## Guides
 
-* [Developer Guides](https://github.com/rassie/jessie/wiki/Developer-guides)
-* [Issue tracking] (https://github.com/rassie/jessie/wiki/Issue-tracking)
-* [User Guides](https://github.com/rassie/jessie/wiki/User-guides)
 * [Using the Builder] (https://github.com/rassie/jessie/wiki/Using-the-builder)
+* [User Guides](https://github.com/rassie/jessie/wiki/User-guides)
+* [How to contribute to Jessie](https://github.com/rassie/jessie/wiki/How-to-contribute-to-Jessie)
+* [Issue tracking] (https://github.com/rassie/jessie/wiki/Issue-tracking)
