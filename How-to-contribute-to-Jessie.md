@@ -62,14 +62,6 @@ This names the function and will ultimately be called using `jessie.theNameOfThe
 
 This part varies - sometimes it's one line for detection and sometimes it's more involved. The principle is you detect a particular feature and assign that implementation to the function name variable when the feature detection has passed.
 
-### Type checking
-
-When type-checking put the type on the left hand side. It doesn't read as well but we have a good reason. The reason is that typos that exclude the second "=" will fail immediately, rather than creating an assignment.
-
-	"string" == typeof whatever // good
-
-	typeof whatever == "string" // bad
-
 ### Find code and tips to help contribute
 
 David Mark has put many tips on CLJ so search for "David Mark Tip" and start to add renditions.
