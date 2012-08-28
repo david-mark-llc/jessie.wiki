@@ -35,8 +35,8 @@ If you're building a site for many browsers then you will choose rendition #3 wh
 
 Most of the jessie functions are dynamic. This means the calling application should check the functions existence before using them allowing the application to degrade (as if JavaScript was turned off). Let's take an example:
 
-	if(jessie.attachListener && jessie.ajax) {
-		// write an application that relies on (and uses) attachListener and ajax
+	if(jessie.attachListener && jessie.addClass) {
+		// write an application that relies on (and uses) attachListener and addClass
 	}
 
 A positive side effect of this design is that you have two choices of what to do when a particular function is not supported in a particular browser:
@@ -140,15 +140,6 @@ Currently the documentation is very basic and the API could change for the bette
 #### create element
 	
 	jessie.createElement("div");
-
-#### ajax
-
-	jessie.ajax("/some/url/", {
-		method: "post",
-		data: "key=value",
-		success: function(responseText, xhr) {},
-		fail: function(xhr) {}
-	});
 
 ### mixin
 
