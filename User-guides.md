@@ -6,7 +6,6 @@ Jessie has a flat API. It is simply a collection of functions where `jessie` is 
 
 	jessie.attachListener
 	jessie.getDescendantsByClassName
-	jessie.ajax
 	jessie.parseJson
 	jessie.forEach
 
