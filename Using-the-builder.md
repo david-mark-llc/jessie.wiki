@@ -2,7 +2,7 @@ The builder has been created using Node.js so you must install that first.
 
 #### About the builder
 
-If you have read the above you should understand how Jessie is designed and therefore understand how the builder needs to work; it takes a list of functions. Each function must specify which rendition to use. The builder will tell you if you're missing any dependencies. Then it will build the jessie.js file for you to your specific needs.
+If you have read the user guides you should understand how Jessie is designed and therefore understand how the builder needs to work; it takes a list of functions. Each function must specify which rendition to use. The builder will tell you if you're missing any dependencies. Then it will build the jessie.js file for you to your specific needs.
 
 #### Using the builder
 
