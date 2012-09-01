@@ -1,4 +1,4 @@
-The builder has been created using Node.js so you must install that first.
+The builder has been created using [Node.js](http://nodejs.org/) so you must install that first.
 
 #### About
 
