@@ -4,7 +4,7 @@ This is a community-authored repository of information about [Jessie](https://gi
 
 ## What is Jessie?
 
-It's _not_ a JS library. It is a repository of cross-browser JS functions, primarily focused on the DOM (an area touched on by virtually every JS library). It includes a Node and Web-based builder that creates custom JS libraries.
+It's _not_ a JS library. It is a repository of [cross-browser](http://en.wikipedia.org/wiki/Cross-browser) JS functions, primarily focused on the DOM (an area touched on by virtually every JS library). It includes a Node and Web-based builder that creates custom JS libraries.
 
 ## Why Jessie?
 
