@@ -1,10 +1,18 @@
 The builder has been created using Node.js so you must install that first.
 
-#### About the builder
+#### About
 
 If you have read the user guides you should understand how Jessie is designed and therefore understand how the builder needs to work; it takes a list of functions. Each function must specify which rendition to use. The builder will tell you if you're missing any dependencies. Then it will build the jessie.js file for you to your specific needs.
 
-#### Using the builder
+#### Setup
+
+1. Install Node.js
+2. Clone the repo
+3. On the command line navigate to /path/to/jessie/builder - in here you will find package.json
+4. Run the command 'npm install' which will install all necessary dependencies
+5. See usage on how to run the builder
+
+#### Usage
 
 There are two ways in which you can use the builder:
 
