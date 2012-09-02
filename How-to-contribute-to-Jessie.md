@@ -73,4 +73,4 @@ David Mark has put many tips on CLJ so search for "David Mark Tip" and start to 
 * [Adding and removing host objects](https://groups.google.com/group/comp.lang.javascript/browse_thread/thread/d1f64857442e3b10/3d3d3d0174a46bcb?hl=en&lnk=gst&q=tip+of+the+day+david)
 * [How to measure element dimensions](https://groups.google.com/group/comp.lang.javascript/browse_thread/thread/24fd33cc9f206ea0/8c8397bebd0a0188?hl=en&lnk=gst&q=tip+of+the+day+david)
 
-You can also use David's MyLibrary code for reference.
+You can also use David's [My Library](http://www.cinsoft.net) code for reference.
