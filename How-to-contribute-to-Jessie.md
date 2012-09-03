@@ -30,6 +30,10 @@ There are coding conventions used for each rendition and it should look somethin
 
 	if(/* some feature detection*/) {
 		theNameOfTheFunction = function(param1, param2) {
+			/*SCAFFOLDING:Start*/
+			// some code here
+			/*SCAFFOLDING:End*/
+
 			/* some implementation based on the feature detection */
 		};
 	}
@@ -66,11 +70,16 @@ This names the function and will ultimately be called using `jessie.theNameOfThe
 
 	if(/* some feature detection*/) {
 		theNameOfTheFunction = function(param1, param2) {
+			/*SCAFFOLDING:Start*/
+			// some code here
+			/*SCAFFOLDING:End*/
 			/* some implementation based on the feature detection */
 		};
 	}
 
 This part varies - sometimes it's one line for detection and sometimes it's more involved. The principle is you detect a particular feature and assign that implementation to the function name variable when the feature detection has passed.
+
+The scaffolding is only required for development as hints for developers using the function in the wrong way. See attachWindowListener for an example. The builder has an option to remove scaffolding and you must use the above delimiters `/*SCAFFOLDING:End*/` and `/*SCAFFOLDING:End*/`.
 
 ### Find code and tips to help contribute
 
