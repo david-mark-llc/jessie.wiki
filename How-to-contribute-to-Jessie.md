@@ -54,6 +54,12 @@ This is exposed in the builder web UI giving a description of what features this
 
 This is also exposed in the builder web UI giving information of where this rendition is going to degrade.
 
+	/*See:
+	Additional information e.g. reciprocal links between related functions
+	*/
+
+This is also exposed in the builder web UI giving additional information about the rendition.
+
 	var theNameOfTheFunction;
 
 This names the function and will ultimately be called using `jessie.theNameOfTheFunction`. It is `undefined` by default and gets assigned a function in the event the feature detection was positive. This is why the API is dynamic and puts the developer in control as mentioned above.
