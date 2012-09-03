@@ -38,11 +38,15 @@ There are coding conventions used for each rendition and it should look somethin
 		};
 	}
 
-So let's break this down slightly:
+So let's break this down slightly...
+
+#### Dependency declarations
 
 	/*global html,isHostMethod*/
 
 This tells the builder and jslint what the dependencies are for the rendition.
+
+#### Description
 
 	/*
 	Description:
@@ -51,6 +55,8 @@ This tells the builder and jslint what the dependencies are for the rendition.
 
 This is exposed in the builder web UI giving a description of what features this rendition relies on and to what context it is best suited.
 
+#### Degrades
+
         /*
 	Degrades:
 	Where this rendition will degrade
@@ -58,11 +64,15 @@ This is exposed in the builder web UI giving a description of what features this
 
 This is also exposed in the builder web UI giving information of where this rendition is going to degrade.
 
+#### See also
+
 	/*See:
 	Additional information e.g. reciprocal links between related functions
 	*/
 
 This is also exposed in the builder web UI giving additional information about the rendition.
+
+#### Function name variable
 
 	var theNameOfTheFunction;
 
@@ -78,6 +88,8 @@ This names the function and will ultimately be called using `jessie.theNameOfThe
 	}
 
 This part varies - sometimes it's one line for detection and sometimes it's more involved. The principle is you detect a particular feature and assign that implementation to the function name variable when the feature detection has passed.
+
+#### Scaffolding tokens
 
 The scaffolding is only required for development as hints for developers using the function in the wrong way. See attachWindowListener for an example. The builder has an option to remove scaffolding and you must use the above delimiters `/*SCAFFOLDING:End*/` and `/*SCAFFOLDING:End*/`.
 
