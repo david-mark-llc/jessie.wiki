@@ -22,6 +22,10 @@ There are coding conventions used for each rendition and it should look somethin
 	Where this rendition will degrade
 	*/
 
+	/*See:
+	Additional information e.g. reciprocal links between related functions
+	*/
+
 	var theNameOfTheFunction;
 
 	if(/* some feature detection*/) {
