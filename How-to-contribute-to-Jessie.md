@@ -104,5 +104,6 @@ David Mark has put many tips on CLJ so search for "David Mark Tip" and start to 
 * [Adding and removing host objects](https://groups.google.com/group/comp.lang.javascript/browse_thread/thread/d1f64857442e3b10/3d3d3d0174a46bcb?hl=en&lnk=gst&q=tip+of+the+day+david)
 * [How to measure element dimensions](https://groups.google.com/group/comp.lang.javascript/msg/8178b2d490d34b0e?hl=en)
 * [How to Compute Styles](https://groups.google.com/group/comp.lang.javascript/browse_thread/thread/fb7af3e938d90588?hl=en&noredirect=true)
+* [How to get and set html](https://groups.google.com/group/comp.lang.javascript/browse_thread/thread/410f4294e4fa8a04?hl=en&noredirect=true)
 
 You can also use David's [My Library](http://www.cinsoft.net) code for reference.
