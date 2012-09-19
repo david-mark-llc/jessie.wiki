@@ -106,5 +106,6 @@ David Mark has put many tips on CLJ so search for "David Mark Tip" and start to 
 * [Computing styles](https://groups.google.com/group/comp.lang.javascript/browse_thread/thread/fb7af3e938d90588?hl=en&noredirect=true)
 * [Getting and setting html](https://groups.google.com/group/comp.lang.javascript/browse_thread/thread/410f4294e4fa8a04?hl=en&noredirect=true)
 * [Querying elements](https://groups.google.com/group/comp.lang.javascript/browse_thread/thread/f80345226219d424?hl=en&noredirect=true)
+* [Querying single elements](https://groups.google.com/group/comp.lang.javascript/browse_thread/thread/7d5a7e0d60081a77?hl=en&noredirect=true)
 
 You can also use David's [My Library](http://www.cinsoft.net) code for reference.
