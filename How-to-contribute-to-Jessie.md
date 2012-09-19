@@ -103,5 +103,6 @@ David Mark has put many tips on CLJ so search for "David Mark Tip" and start to 
 * [Properties and attributes](https://groups.google.com/group/comp.lang.javascript/browse_thread/thread/838804e32224601f/502a23cab0057bcd?hl=en&lnk=gst&q=tip+of+the+day+david)
 * [Adding and removing host objects](https://groups.google.com/group/comp.lang.javascript/browse_thread/thread/d1f64857442e3b10/3d3d3d0174a46bcb?hl=en&lnk=gst&q=tip+of+the+day+david)
 * [How to measure element dimensions](https://groups.google.com/group/comp.lang.javascript/msg/8178b2d490d34b0e?hl=en)
+* [How to Compute Styles](https://groups.google.com/group/comp.lang.javascript/browse_thread/thread/fb7af3e938d90588?hl=en&noredirect=true)
 
 You can also use David's [My Library](http://www.cinsoft.net) code for reference.
