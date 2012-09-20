@@ -108,5 +108,6 @@ David Mark has put many tips on CLJ so search for "David Mark Tip" and start to 
 * [Querying elements](https://groups.google.com/group/comp.lang.javascript/browse_thread/thread/f80345226219d424?hl=en&noredirect=true)
 * [Querying single elements](https://groups.google.com/group/comp.lang.javascript/browse_thread/thread/7d5a7e0d60081a77?hl=en&noredirect=true)
 * [Determining element position](https://groups.google.com/group/comp.lang.javascript/browse_thread/thread/cd625a14ce603084?hl=en&noredirect=true)
+* [Measuring the viewport](https://groups.google.com/group/comp.lang.javascript/browse_thread/thread/c611a7fecdb75edb/d4cce070c87c270b)
 
 You can also use David's [My Library](http://www.cinsoft.net) code for reference.
