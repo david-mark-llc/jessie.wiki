@@ -1,4 +1,4 @@
-Issues can currently be split into 3 categories:
+[Issues](https://github.com/rassie/jessie/issues?direction=desc&sort=updated&state=open) can currently be split into 3 categories:
 
 1. Bugs
 2. Functions/renditions that need implementing
