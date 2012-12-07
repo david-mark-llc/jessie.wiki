@@ -2,4 +2,4 @@
 
 Please put braces around the function and invocation parens:
 
-(function() {}())
+    (function() {}())
