@@ -30,5 +30,5 @@ So again, why not? Try something different. It's the universal solution for thin
 
 * [Using the Builder] (https://github.com/rassie/jessie/wiki/Using-the-builder)
 * [User Guides](https://github.com/rassie/jessie/wiki/User-guides)
-* [How to contribute to Jessie](https://github.com/rassie/jessie/wiki/How-to-contribute-to-Jessie)
+* [Writing functions and renditions](https://github.com/rassie/jessie/wiki/Writing-functions-and-renditions)
 * [Issue tracking] (https://github.com/rassie/jessie/wiki/Issue-tracking)
