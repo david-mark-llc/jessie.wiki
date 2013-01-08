@@ -34,5 +34,5 @@ So again, why not? Try something different. It's the universal solution for thin
 ## Authoring guides
 
 * [Authoring: Writing functions and renditions](https://github.com/rassie/jessie/wiki/Authoring:-Functions-&-Renditions)
-* [Authoring: Code conventions](https://github.com/rassie/jessie/wiki/Code-conventions)
-* [Issue tracking] (https://github.com/rassie/jessie/wiki/Issue-tracking)
+* [Authoring: Code conventions](https://github.com/rassie/jessie/wiki/Authoring:-Code-conventions)
+* [Authoring: Issue tracking] (https://github.com/rassie/jessie/wiki/Issue-tracking)
