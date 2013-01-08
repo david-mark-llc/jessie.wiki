@@ -57,7 +57,7 @@ This is exposed in the builder web UI giving a description of what features this
 
 #### Degrades
 
-        /*
+	/*
 	Degrades:
 	Where this rendition will degrade
 	*/
