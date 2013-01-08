@@ -17,7 +17,7 @@ There are coding conventions used for each rendition and it should look somethin
 	The description of the rendition
 	*/
 
-        /*
+	/*
 	Degrades:
 	Where this rendition will degrade
 	*/
