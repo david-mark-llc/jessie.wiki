@@ -36,3 +36,4 @@ So again, why not? Try something different. It's the universal solution for thin
 * [Authoring: Writing functions and renditions](https://github.com/rassie/jessie/wiki/Authoring:-Functions-&-Renditions)
 * [Authoring: Code conventions](https://github.com/rassie/jessie/wiki/Authoring:-Code-conventions)
 * [Authoring: Issue tracking] (https://github.com/rassie/jessie/wiki/Authoring:-Issue-tracking)
+* [Authoring: Cross browser articles](https://github.com/rassie/jessie/wiki/Authoring:--Cross-browser-articles)
