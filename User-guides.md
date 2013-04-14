@@ -48,4 +48,4 @@ There will be no change to the application code meaning Jessie can grow or shrin
 
 Only the highest-level functions should be detected. Failure to detect API functions will result in applications that are unpredictable outside of supporting environments. This may be acceptable in some contexts (e.g. PhoneGap apps), in which case the detection can be skipped.
 
-Peter Michaux has an excellent article based on this concept found [here](http://peter.michaux.ca/articles/cross-browser-widgets).
+Peter Michaux has an excellent [article based on this concept](http://peter.michaux.ca/articles/cross-browser-widgets).
