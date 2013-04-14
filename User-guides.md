@@ -46,6 +46,6 @@ A positive side effect of this design is that you have two choices of what to do
 
 There will be no change to the application code meaning Jessie can grow or shrink as your project requirements change.
 
-Only the highest-level functions should be detected. Failure to detect API functions will result in applications that are unpredictable outside of supporting environments. This may be acceptable in some environments (e.g. PhoneGap apps), in which case the detection can be skipped.
+Only the highest-level functions should be detected. Failure to detect API functions will result in applications that are unpredictable outside of supporting environments. This may be acceptable in some contexts (e.g. PhoneGap apps), in which case the detection can be skipped.
 
 Peter Michaux has an excellent article based on this concept found [here](http://peter.michaux.ca/articles/cross-browser-widgets).
