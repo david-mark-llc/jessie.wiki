@@ -33,9 +33,9 @@ If you're building a site for many browsers then you will choose rendition #3 wh
 
 ### Dynamic API
 
-Most of the jessie functions are dynamic. This means the calling application should check the functions existence before using them allowing the application to degrade (as if JavaScript was turned off). Let's take an example:
+Most of the jessie functions are dynamic. This means the calling application _should_ check the functions existence before using them allowing the application to degrade (as if JavaScript was turned off). Let's take an example:
 
-	if(jessie.attachListener && jessie.addClass) {
+	if (jessie.attachListener && jessie.addClass) {
 		// write an application that relies on (and uses) attachListener and addClass
 	}
 
@@ -44,6 +44,8 @@ A positive side effect of this design is that you have two choices of what to do
 1. Degrade gracefully
 2. Simply create another rendition that allows that function to work in another set of browsers. 
 
-There will be no change to the application code meaning Jessie can grow or shrink as your project requirements change. 
+There will be no change to the application code meaning Jessie can grow or shrink as your project requirements change.
+
+Only the highest-level functions should be detected. Failure to detect API functions will result in applications that are unpredictable outside of supporting environments. This may be acceptable in some environments (e.g. PhoneGap apps), in which case the detection can be skipped.
 
 Peter Michaux has an excellent article based on this concept found [here](http://peter.michaux.ca/articles/cross-browser-widgets).
