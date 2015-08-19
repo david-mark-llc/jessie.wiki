@@ -12,8 +12,10 @@ Options:
     --minify             Minify the output using UglifyJS
     --namespace [name]   The name of the global variable to export
 
-        // e.g. Linux
-	node command.js -o /path/to/jessie.js bind:1 attachListener:2 
+Examples:
 
-        // e.g. windows
-	node command.js getEventTarget:1 attachListener:2 > /path/to/jessie.js
+    // e.g. Linux
+    node command.js -o /path/to/jessie.js bind:1 attachListener:2 
+
+    // e.g. windows
+    node command.js getEventTarget:1 attachListener:2 > /path/to/jessie.js
