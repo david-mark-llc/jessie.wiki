@@ -1,5 +1,3 @@
-#### About
-
 If you have read the user guides you should have a good idea how Jessie is designed, and therefore, how the builder needs to work.
 
 The builder needs to be given a list of functions. Each function must specify which rendition to use. The builder will tell you if you're missing any dependencies. Then it will build you specified Jessie.
