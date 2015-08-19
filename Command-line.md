@@ -4,7 +4,7 @@ If you have read the user guides you should have a good idea how Jessie is desig
 
 The builder needs to be given a list of functions. Each function must specify which rendition to use. The builder will tell you if you're missing any dependencies. Then it will build you specified Jessie.
 
-##### Command line
+## Options
 
 Options:
 
@@ -17,9 +17,9 @@ Options:
 Example on Linux
 
 	cd builder
-	node command.js -o /path/to/jessie.js bind:1 attachListener:2 attachBoundListener:1 query:1 toArray:1
+	node command.js -o /path/to/jessie.js bind:1 attachListener:2 
 
 Example on Windows:
 
 	cd builder
-	node command.js getEventTarget:1 attachListener:2 delegateTagNameListener:1 > /path/to/jessie.js
+	node command.js getEventTarget:1 attachListener:2 > /path/to/jessie.js
