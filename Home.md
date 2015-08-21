@@ -26,4 +26,4 @@ Over the course of roughly the last fifteen years, the multi-browser, get-it-don
 
 So again, why not? Try something different. It's the universal solution for things that don't work.
 
-[User guides](https://github.com/rassie/jessie/wiki/User-guides)
+[User guides](https://github.com/cinsoft/jessie/wiki/User-guides)
