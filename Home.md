@@ -26,12 +26,4 @@ Over the course of roughly the last fifteen years, the multi-browser, get-it-don
 
 So again, why not? Try something different. It's the universal solution for things that don't work.
 
-## User guides
-
-* [User guides](https://github.com/rassie/jessie/wiki/User-guides)
-
-## Authoring guides
-
-* [Authoring: Code conventions](https://github.com/rassie/jessie/wiki/Authoring:-Code-conventions)
-* [Authoring: Issue tracking] (https://github.com/rassie/jessie/wiki/Authoring:-Issue-tracking)
-* [Authoring: Cross browser articles](https://github.com/rassie/jessie/wiki/Authoring:--Cross-browser-articles)
+[User guides](https://github.com/rassie/jessie/wiki/User-guides)
